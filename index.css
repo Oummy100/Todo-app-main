@@ -1,0 +1,98 @@
+.background-image {
+  background-image: url(images/bg-desktop-light.jpg); 
+  background-size: cover;      
+  background-position: center;  
+  background-repeat: no-repeat; 
+  
+  width: 100%;
+  height: 40vh; 
+}
+
+.Todo{
+position: absolute;
+top: 15%;
+color:white ;
+margin-left: 20rem;
+font-size: 40px;
+}
+
+.MoonIcon{
+position: absolute;
+top: 15%;
+color:white ;
+margin-left: 45rem;
+}
+
+.CurrentlyTyping{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 30%;
+    background: white;
+    margin-left: 20rem;
+    width: 400px;
+    border-radius: 5px;
+    height: 35px;
+    color: rgb(68, 68, 119);
+}
+
+.SecondPart{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 37%;
+    background: white;
+    margin-left: 20rem;
+    width: 400px;
+    border-radius: 5px;
+    height: 300px;
+    box-shadow:  1px 2px 5px rgb(211, 207, 207);
+    color: rgb(68, 68, 119);
+  
+}
+
+.div{
+    display: flex;
+    align-items: center;
+    align-items: center;
+    background: white;
+    width: 400px;
+    height: 15%;   
+    margin-bottom: 0px;
+    border-bottom: solid 1px gray;
+
+}
+
+.ItemsClearCompleted{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    color: gray;
+}
+
+.items{
+    margin-left: 15px;
+}
+
+.ClearCompleted{
+    margin-right: 15px;
+}
+
+.DragAndDrop{
+    position: absolute;
+    top: 700px;
+    color: gray;
+    margin-left: 425px;
+}
+
+.AllActiveCompleted{
+display: flex;
+justify-content: space-between;
+width: 37%;
+margin-left: 105px;
+position: absolute;
+top: 83.5%;
+color: gray;
+}
