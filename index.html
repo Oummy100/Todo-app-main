@@ -5,73 +5,68 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="style.css">
   
   <title>Frontend Mentor | Todo app</title>
 
 </head>
 <body>
 <div class="CurrentlyTyping">
-  <label>
-<input type="checkbox">
-Currently Typing
-</label>
+    <input class="checkbox" type="radio">
+<input class="text1" type="text" id="input-box" placeholder="Currently Typing">
 </div>
 
 <div class="SecondPart">
-  <div class="div">
-    <label>
-<input type="checkbox">
-Text
-</label>
-  </div>
+  <ul>
+   <li>
+    <input class="checkbox1" type="radio">
+<input class="text"  type="text">
+</li>
+  </ul>
   
+<ul>
+   <li>
+    <input class="checkbox1" type="radio">
+<input class="text" type="text">
 
-<div class="div">
-  <label>
-<input type="checkbox">
-Text
-</label>
-</div>
+</li>
+  </ul>
+
+  <ul>
+   <li>
+    <input class="checkbox1" type="radio">
+<input class="text" type="text">
 
 
-<div class="div">
-  <label>
-<input type="checkbox">
-Text
-</label>
-</div>
+</li>
+  </ul>
 
-<div class="div">
-  <label>
-<input type="checkbox">
-Text
-</label>
-</div>
- 
-<div class="div">
-  <label>
-<input type="checkbox">
-Text
-</label>
-</div>
+  <ul>
+   <li>
+    <input class="checkbox1" type="radio">
+<input class="text" type="text">
+
+</li>
+  </ul>
+
+  
 
 <div class="ItemsClearCompleted">
   <div class="items">
     items left
   </div>
   <div class="ClearCompleted">
-   Clear Completed
+   <button>Clear Completed</button>
   </div>
 </div>
 
 <div class="AllActiveCompleted">
   <div class="all">
-All
+<button>All</button>
   </div>
-Active
+<button>Active</button>
   <div class="active">
-Completed
+<button>Completed</button>
   </div>
 </div>
 
@@ -81,7 +76,10 @@ Completed
 </div>
 <div class="background-image">
   <div class="Todo">Todo</div>
-<div class="MoonIcon"><img src="images/icon-moon.svg" alt=""></div>
+  <label>
+<input class="theme"  type="button" name="">
+
+  </label>
 </div>
 <div class="DragAndDrop">
 Drag and drop to reorder list
